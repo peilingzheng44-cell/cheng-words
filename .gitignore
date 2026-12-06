@@ -1,0 +1,40 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+/build-verification.log
+/build-final.log
+/build-style*.log
+/build-v11*.log
+
+# Local IDE state, caches and machine-specific configuration
+/.idea/
+/.kotlin/
+**/build/
+*.log
+
+# Signing keys, credentials and local environment files
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+
+# Generated packages and device verification captures
+*.apk
+*.aab
